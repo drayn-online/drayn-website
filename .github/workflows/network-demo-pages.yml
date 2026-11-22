@@ -37,13 +37,13 @@ jobs:
         uses: actions/configure-pages@v5
       - name: Prepare website
         run: |
-          mkdir -p _site/preview
-          cp ./*.html _site/
+          mkdir -p _site/research
+          cp index.html _site/index.html
+          cp research/beyond-the-context-window.html _site/research/beyond-the-context-window.html
           cp favicon.svg _site/favicon.svg
           cp robots.txt _site/robots.txt
           cp sitemap.xml _site/sitemap.xml
           cp CNAME _site/CNAME
-          cp -R preview/. _site/preview/
           touch _site/.nojekyll
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
