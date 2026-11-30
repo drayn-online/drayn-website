@@ -11,6 +11,7 @@ on:
       - 'sitemap.xml'
       - 'CNAME'
       - 'preview/**'
+      - 'works/**'
       - '.github/workflows/network-demo-pages.yml'
   workflow_dispatch:
 
@@ -40,6 +41,7 @@ jobs:
           mkdir -p _site/research
           cp index.html _site/index.html
           cp research/beyond-the-context-window.html _site/research/beyond-the-context-window.html
+          cp -r works _site/works
           cp favicon.svg _site/favicon.svg
           cp robots.txt _site/robots.txt
           cp sitemap.xml _site/sitemap.xml
